@@ -905,6 +905,42 @@
       "posterUrl": "https://studio-public-demos.github.io/evening-energy-trading-showcase/assets/social-preview.png",
       "dataProvenance": "Synthetic demonstration values. No customer names, contract terms or historical customer demand data are included.",
       "title": "Evening Energy | Commercial Dashboard"
+    },
+    {
+      "repo_name": "ongole-urban-geoai",
+      "name": "Ongole Urban GeoAI — Public Sector Pilot",
+      "summary": "Urban geospatial intelligence platform for Ongole Municipal Corporation with building geometry extraction, spatial analysis, and decision-support dashboards.",
+      "description": "A spatial intelligence platform for Ongole Municipal Corporation demonstrating AI-powered building extraction from satellite imagery, cadastre-registered roof polygons, multi-model bake-off evaluation, and operational dashboards for urban planning. Built with Nebula Cloud Studio, integrating SAM3 and XUNet two-track models for building geometry correction and corroboration.",
+      "primaryCategory": "geoai-earth-intelligence",
+      "industry": [
+        "government",
+        "geospatial-smart-cities",
+        "urban-planning"
+      ],
+      "tags": [
+        "GeoAI",
+        "Building Extraction",
+        "Satellite Imagery",
+        "Urban Planning",
+        "Municipal Corporation",
+        "Spatial Intelligence",
+        "Digital Twin",
+        "SAM3",
+        "XUNet"
+      ],
+      "technologyStack": [
+        "Nebula Cloud Studio",
+        "SAM3 Pipeline",
+        "RAMP XUNet ONNX",
+        "GeoJSON",
+        "CesiumJS"
+      ],
+      "maturity": "beta",
+      "accessMode": "public",
+      "repoUrl": "https://github.com/studio-public-demos/ongole-urban-geoai",
+      "pagesUrl": "https://studio-public-demos.github.io/ongole-urban-geoai/",
+      "dataProvenance": "Ongole Municipal Corporation 129 km² pilot area, EPSG:32644, ~1 km² POC AOI; building geometry corrections via circular-cadastre-IoU validation, ~1.7 m C1.1 lineage shift; separated denominators for honest evaluation.",
+      "title": "Ongole Urban GeoAI — Public Sector Pilot"
     }
   ]
 }
