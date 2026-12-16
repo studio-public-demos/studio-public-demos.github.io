@@ -1,13 +1,144 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ongole Urban GeoAI</title>
-    <meta http-equiv="refresh" content="0; url=https://studio-public-demos.github.io/showcase/ongole-urban-geoai/">
-    <meta name="description" content="Ongole Urban GeoAI - Public Demo Showcase">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ongole Urban GeoAI — Public Sector Pilot</title>
+  <meta name="description" content="Urban geospatial intelligence platform for Ongole Municipal Corporation with building geometry extraction, spatial analysis, and decision-support dashboards.">
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: Inter, system-ui, sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+    }
+    main {
+      max-width: 640px;
+      padding: 48px 32px;
+      text-align: center;
+    }
+    h1 {
+      font-size: 2rem;
+      font-weight: 800;
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+    .subtitle {
+      font-size: 1.1rem;
+      color: #64748b;
+      margin-bottom: 32px;
+    }
+    .features {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 40px;
+    }
+    .feature {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 16px;
+      background: white;
+      border-radius: 8px;
+      border: 1px solid #e2e8f0;
+      text-align: left;
+    }
+    .feature-icon {
+      flex-shrink: 0;
+      width: 32px;
+      height: 32px;
+      background: #dbeafe;
+      color: #1d4ed8;
+      display: grid;
+      place-items: center;
+      border-radius: 6px;
+      font-weight: 700;
+    }
+    .feature-text {
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+    .feature-text strong {
+      display: block;
+      color: #1e293b;
+      margin-bottom: 4px;
+    }
+    .links {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 24px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .btn-primary {
+      background: #1d4ed8;
+      color: white;
+    }
+    .btn-primary:hover {
+      background: #1e40af;
+    }
+    .btn-secondary {
+      background: white;
+      color: #1d4ed8;
+      border: 1px solid #1d4ed8;
+    }
+    .btn-secondary:hover {
+      background: #dbeafe;
+    }
+    .disclaimer {
+      margin-top: 40px;
+      font-size: 0.8rem;
+      color: #94a3b8;
+      line-height: 1.5;
+    }
+  </style>
 </head>
 <body>
-    <p>Redirecting to Ongole Urban GeoAI showcase...</p>
+  <main>
+    <h1>Ongole Urban GeoAI</h1>
+    <p class="subtitle">Urban geospatial intelligence platform for Ongole Municipal Corporation</p>
+    
+    <div class="features">
+      <div class="feature">
+        <div class="feature-icon">1</div>
+        <div class="feature-text"><strong>Building Extraction</strong>Multi-model ensemble building footprint detection from 3 cm drone imagery</div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">2</div>
+        <div class="feature-text"><strong>Object Intelligence</strong>Automated detection of roads, trees, vehicles, and infrastructure</div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">3</div>
+        <div class="feature-text"><strong>Geometry Correction</strong>Cadastre-registered polygon refinement and topology validation</div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">4</div>
+        <div class="feature-text"><strong>Change Detection</strong>Multi-epoch comparison for urban dynamics monitoring</div>
+      </div>
+    </div>
+    
+    <div class="links">
+      <a href="https://github.com/studio-public-demos/studio-public-demos.github.io/tree/main/showcase/ongole-urban-geoai" class="btn btn-primary">View Project</a>
+      <a href="https://ongolepoc.nebulacloud.ai" class="btn btn-secondary">Visit Portal</a>
+    </div>
+    
+    <p class="disclaimer">
+      <strong>About this demo:</strong> This showcase highlights the Ongole Urban GeoAI pilot for Ongole Municipal Corporation, Andhra Pradesh. The project demonstrates AI-powered building extraction, spatial analysis, and decision-support capabilities using high-resolution drone imagery and multi-model ensemble approaches. All outputs are for demonstration and public sector planning purposes.
+    </p>
+  </main>
 </body>
 </html>
