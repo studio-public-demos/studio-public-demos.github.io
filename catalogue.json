@@ -938,7 +938,7 @@
       "maturity": "beta",
       "accessMode": "public",
       "repoUrl": "https://github.com/studio-public-demos/studio-public-demos.github.io/tree/main/showcase/ongole-urban-geoai",
-      "pagesUrl": "https://studio-public-demos.github.io/showcase/ongole-urban-geoai/",
+      "pagesUrl": "https://ongolepoc.nebulacloud.ai/",
       "dataProvenance": "Ongole Municipal Corporation 129 km² pilot area, EPSG:32644, ~1 km² POC AOI; building geometry corrections via circular-cadastre-IoU validation, ~1.7 m C1.1 lineage shift; separated denominators for honest evaluation.",
       "title": "Ongole Urban GeoAI — Public Sector Pilot"
     }
